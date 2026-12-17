@@ -3,8 +3,13 @@ function PiedDePage() {
 
   return (
     <footer className="pied">
-      <p>{`© ${annee} Journées Tech`}</p>
-      <p>Contact : <a href="mailto:contact@example.com">contact@example.com</a></p>
+      <div className="pied-contenu">
+        <p><strong>JOURNÉES TECH ISTILE</strong></p>
+        <address>
+          Contact : <a href="mailto:contact@istile.com">contact@istile.com</a>
+        </address>
+        <p><small>{`© ${annee} Tous droits réservés`}</small></p>
+      </div>
     </footer>
   )
 }

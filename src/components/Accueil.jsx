@@ -4,7 +4,7 @@ function Accueil() {
   const reste = joursAvant(2027, 3, 18)
 
   return (
-    <section id="accueil" className="bloc">
+    <section id="accueil" className="bloc banniere">
       <h1>Journées Tech</h1>
       <p>Deux jours pour apprendre, pratiquer et échanger.</p>
       <p>18 et 19 mars 2027, Campus ISTILE</p>

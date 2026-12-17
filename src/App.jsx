@@ -14,8 +14,8 @@ function App() {
       <main>
         <Accueil />
         <ChiffresCles />
-        <Programme />
         <ActiviteUne />
+        <Programme />
         <Inscription />
         <InfosPratiques />
       </main>

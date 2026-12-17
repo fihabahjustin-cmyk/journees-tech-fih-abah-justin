@@ -113,3 +113,16 @@ button { background: #14213d; color: #ffffff; border: 0; cursor: pointer; }
   .chiffres li { flex: 1; }
   table { font-size: 1rem; }
 }
+
+/* Nouveau style */
+body { color: #1b2a22; background: #f4f8f5; }
+.entete, .pied, button { background: #14503c; }
+.menu a, .pied a { color: #b7f0ad; }
+.banniere { align-items: center; text-align: center; padding: 2rem 1rem; background: #e0efe4; border-radius: 12px; }
+h2 { padding-bottom: 0.25rem; border-bottom: 3px solid #2f8f5b; }
+.carte { border-left: 0; border-top: 4px solid #2f8f5b; border-radius: 8px; }
+.chiffres li { text-align: center; border-radius: 8px; }
+th { background: #e0efe4; }
+button { border-radius: 6px; }
+.pied-contenu { display: flex; flex-direction: column; gap: 0.25rem; }
+.pied address { font-style: normal; }
